@@ -1,24 +1,24 @@
-## Hola, soy Agustin Perez
+## Hi, I'm Agustin Perez
 
-Desarrollador web en [AelixLabs](https://www.aelixlabs.com/es). Hago sitios a medida y automatizo tareas repetitivas con IA para empresas pequeñas y grandes.
+Web developer at [AelixLabs](https://www.aelixlabs.com/en). I build custom websites and automate repetitive tasks with AI for businesses large and small.
 
-### Qué hago
+### What I do
 
-- **Desarrollo web:** sitios y tiendas online a medida, con mantenimiento
-- **Automatizaciones con IA:** email, hojas de cálculo, CRM y WhatsApp conectados entre sí
-- **Agentes de IA:** asistentes que responden consultas y preparan documentos
+- **Web development:** custom websites and online stores, with ongoing maintenance
+- **AI automation:** email, spreadsheets, CRM and WhatsApp working together
+- **AI agents:** assistants that answer questions and prepare documents
 
-### Proyectos
+### Projects
 
-- [Rawzik](https://www.rawzik.com): música digital
-- [García Inmobiliaria](https://www.garciainmobiliariavh.com): inmobiliaria
-- [Esquizosonica](https://www.esquizosonica.com): radio online 24 horas
+- [Rawzik](https://www.rawzik.com): digital music
+- [García Inmobiliaria](https://www.garciainmobiliariavh.com): real estate
+- [Esquizosonica](https://www.esquizosonica.com): 24-hour online radio
 - [PayoutDoctor](https://payoutdoctor.com): trading
 
-### Tecnologías
+### Tech stack
 
 Nuxt · Vue · TypeScript · Python · n8n · Vercel
 
-### Contacto
+### Contact
 
-[aelixlabs.com](https://www.aelixlabs.com/es) · aelixlabs@gmail.com
+[aelixlabs.com](https://www.aelixlabs.com/en) · aelixlabs@gmail.com
